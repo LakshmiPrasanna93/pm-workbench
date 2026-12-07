@@ -1,4 +1,4 @@
-# pm-claude-skills
+# PM Workbench
 
 Claude skills that turn everyday product management work into repeatable, reviewable workflows.
 
