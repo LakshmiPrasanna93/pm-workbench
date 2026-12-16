@@ -17,7 +17,7 @@ Most PM writing follows the same patterns: PRDs, briefs, epics, decks. Encoding 
 | `branded-deck` | Builds a slide deck from a brief using a consistent visual template | Planned |
 
 ## How to use
-Each skill will live in its own folder with a `SKILL.md`. Copy the folder into your Claude skills directory, or upload it in Claude settings.
+Each available skill has its own folder with a `SKILL.md`. Copy the folder into your Claude skills directory, or upload it in Claude settings.
 
 ## Author
 [Lakshmi Prasanna](https://lakshmiprasanna93.github.io) · Senior PM building enterprise admin platforms and AI agents
